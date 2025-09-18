@@ -1,5 +1,3 @@
-package week4;
-
 public class TemperatureConverter {
 
     public static double fahrenheitToCelsius(double fahrenheit) {
